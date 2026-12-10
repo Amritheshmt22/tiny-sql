@@ -1,0 +1,21 @@
+id,name,dept_id,salary,hired,manager_id
+1,Aarav Sharma,1,145000,2019-04-01,
+2,Diya Patel,1,98000,2021-07-15,1
+3,Rohan Iyer,1,112000,2020-01-20,1
+4,Meera Nair,2,87000,2018-11-05,
+5,Kabir Singh,2,76000,2022-02-14,4
+6,Ananya Rao,3,54000,2021-09-01,
+7,Vikram Desai,3,61000,2020-06-30,6
+8,Sara Khan,4,132000,2017-03-12,
+9,Arjun Menon,4,121000,2019-08-19,8
+10,Priya Kulkarni,1,104000,2022-05-23,1
+11,Aditya Joshi,2,69000,2023-01-09,4
+12,Nisha Verma,5,95000,2016-12-01,
+13,Rahul Pillai,3,,2023-07-17,6
+14,Ishita Bose,4,118000,2021-11-11,8
+15,Karan Malhotra,1,150000,2015-02-02,
+16,Tara Krishnan,2,82000,2020-09-28,4
+17,Dev Sharma,3,47000,2024-01-15,6
+18,Leela Reddy,4,126000,2018-05-07,8
+19,Manav Gupta,1,91000,2022-08-08,15
+20,Zoya Ahmed,2,73000,2024-03-04,4
